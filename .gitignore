@@ -1,4 +1,4 @@
 .terraform
 .terraform.lock.hcl
-terrafrom.tfstate.backup
+terraform.tfstate.backup
 terraform.tfstate
